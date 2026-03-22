@@ -1,0 +1,9 @@
+{
+	"WindowTitle": "Capital Clicker",
+	"WindowSizeX": 1920,
+  	"WindowSizeY": 1080,
+	"Debug": false,
+
+	"Tressorerie": 50,
+	"ProductionConfig" : ["Crayons","Piles","Petite_Calculatrice"]
+}
